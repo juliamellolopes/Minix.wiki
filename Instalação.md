@@ -1,3 +1,5 @@
+# Instalação da Máquina Virtual
+
 Primeiramente, para a instalação do [**MINIX 3**](https://www.minix3.org/) recomenda-se o uso de uma máquina virtual. Como máquina virtual usaremos o [**VMware Workstation Player**](https://www.vmware.com/br/products/workstation-player/workstation-player-evaluation.html), para fazer seu download basta clicar em seu nome em azul, bastando escolher conforme sua versão de sistema operacional.
 
 <div align="center">
@@ -40,6 +42,8 @@ Após a seleção da ISO, passa a escolha do nome da máquina virtual que será 
 <img src="https://user-images.githubusercontent.com/84411392/194723682-c0ca79fa-91f6-4a31-b49e-0f64085bf367.png" width="800px"/>
 
 </div>
+
+#Instalação do MINIX 3
 
 Ao iniciarmos a máquina virtual criada começarão os passos para instalação do [**MINIX 3**](https://www.minix3.org/). Assim, na tela inicial escolheremos a opção "1. Regular MINIX 3", em seguida será pedido um login, basta digitar "root".
 
