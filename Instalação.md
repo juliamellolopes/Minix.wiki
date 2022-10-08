@@ -53,7 +53,7 @@ Ao iniciarmos a máquina virtual criada começarão os passos para instalação 
 
 </div>
 
-Em seguida digitaremos **"setup"** para começar a instalação e em seguida se abrirá um MENU com 4 opções, porém só apertaremos ENTER para continuar com a instalação, então escolheremos o idioma que será usado para o teclado.
+Em seguida digitaremos **"setup"** para começar a instalação e em seguida se abrirá um MENU com 4 opções, porém só apertaremos **ENTER** para continuar com a instalação, então escolheremos o idioma que será usado para o teclado.
 
 <div align="center">
 
@@ -92,6 +92,10 @@ Por fim, escolhemos o modelo de interface de rede, conforme o hardware do usuár
 <img src="https://user-images.githubusercontent.com/84411392/194724475-be16d9f8-ac90-414e-b6f5-9cbb4b559249.png" width="800px"/>
 
 </div>
+
+# Primeiro "Hello World" no MINIX 3
+
+Para criarmos nosso primeiro "Hello World" em C no MINIX, primeiramente precisaremos logar no sistema com **"root"** e em seguida criaremos um arquivo
 
 
 
