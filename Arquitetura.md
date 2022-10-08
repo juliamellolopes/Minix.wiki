@@ -136,6 +136,6 @@ O [***User-land***](https://wiki.minix3.org/doku.php?id=developersguide:overview
 
 <u>Observação:</u>  A interface de programação de aplicativos [**(API)**](https://en.wikipedia.org/wiki/API) fornecida na camada mais baixa é em padrão [POSIX](https://pt.wikipedia.org/wiki/POSIX).
 
-O [**MINIX 3**](https://www.minix3.org/) é um **sistema micronúcleo** é fornecido com um sistema básico praticamente idêntico ao do [NetBSD](https://pt.wikipedia.org/wiki/POSIX) (Definição). O software e utilitários extras geralmente são instalados via [pkgin](https://pkgin.net), que é um gerenciador de pacotes binários para [pkgsrc](https://www.pkgsrc.org/), a enorme coleção de portas de programas e bibliotecas disponíveis no [NetBSD](https://www.netbsd.org) e outros sistemas operacionais.
+O [**MINIX 3**](https://www.minix3.org/) é um **sistema micronúcleo** é fornecido com um sistema básico praticamente idêntico ao do [NetBSD](https://pt.wikipedia.org/wiki/POSIX) (Definição). O software e utilitários extras geralmente são instalados via [pkgin](https://pkgin.net), que é um gerenciador de pacotes binários para [pkgsrc](https://www.pkgsrc.org/), a enorme coleção de portas de programas e bibliotecas disponíveis no [NetBSD](https://www.netbsd.org) e outros
 
 </p>
