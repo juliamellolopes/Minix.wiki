@@ -50,34 +50,38 @@ Ao iniciarmos a máquina virtual criada começarão os passos para instalação 
 </div>
 
 Em seguida digitaremos "setup" para começar a instalação e em seguida se abrirá um MENU com 4 opções, porém só apertaremos ENTER para continuar com a instalação, então escolheremos o idioma que será usado para o teclado.
+
 <div align="center">
 
 <img src="https://user-images.githubusercontent.com/84411392/194724306-eb8d33d6-bb13-4151-8b70-98d1e3321e1f.png" width="800px"/>
 
 </div>
 
-Após isso, 
+Após isso, confirmamos com um "ENTER" para prosseguir automaticamente coma instalação e em seguida escolher o numero do disco que será usado, nesse caso o disco "0".
+
 <div align="center">
 
 <img src="https://user-images.githubusercontent.com/84411392/194724357-89eeb947-d608-48e3-9eef-8accfbee39de.png" width="800px"/>
 
 </div>
 
-Em seguida,
+Em seguida, confirmamos com "yes" para prosseguir na instalação, escolhemos o tamanho usado pelo MINIX 3, recomendado de "1914", e por fim confirmamos o tamanho escolhido com um "Y".
+
 <div align="center">
 
 <img src="https://user-images.githubusercontent.com/84411392/194724414-6f7e79bb-845c-461b-8c39-73d6297f189c.png" width="800px"/>
 
 </div>
 
-Após isso, 
+Após isso, confirmamos o tamanho do bloco de sistema com "4" e são carregados alguns arquivos de instalação.
 
 <div align="center">
 
 <img src="https://user-images.githubusercontent.com/84411392/194724439-ef7dcdd7-3e5f-4844-828b-2e4b7d07c45b.png" width="800px"/>
 
 </div>
-Por fim,
+
+Por fim, escolhemos o modelo de interface de rede, conforme o hardware do usuário, a ser usado pelo MINIX 3 e definimos a configuração automática na opção "1. Automatically using DHCP" e então o sistema estará totalmente instalado, precisaremos apenas reiniciar o sistema dando um "reboot" e ele estará pronto para uso.
 
 <div align="center">
 
