@@ -43,9 +43,9 @@ Após a seleção da ISO, passa a escolha do nome da máquina virtual que será 
 
 </div>
 
-#Instalação do MINIX 3
+# Instalação do MINIX 3 na Máquina Virtual
 
-Ao iniciarmos a máquina virtual criada começarão os passos para instalação do [**MINIX 3**](https://www.minix3.org/). Assim, na tela inicial escolheremos a opção "1. Regular MINIX 3", em seguida será pedido um login, basta digitar "root".
+Ao iniciarmos a máquina virtual criada começarão os passos para instalação do [**MINIX 3**](https://www.minix3.org/). Assim, na tela inicial escolheremos a opção **"1. Regular MINIX 3"**, em seguida será pedido um login, basta digitar **"root"**.
 
 <div align="center">
 
@@ -53,7 +53,7 @@ Ao iniciarmos a máquina virtual criada começarão os passos para instalação 
 
 </div>
 
-Em seguida digitaremos "setup" para começar a instalação e em seguida se abrirá um MENU com 4 opções, porém só apertaremos ENTER para continuar com a instalação, então escolheremos o idioma que será usado para o teclado.
+Em seguida digitaremos **"setup"** para começar a instalação e em seguida se abrirá um MENU com 4 opções, porém só apertaremos ENTER para continuar com a instalação, então escolheremos o idioma que será usado para o teclado.
 
 <div align="center">
 
@@ -61,7 +61,7 @@ Em seguida digitaremos "setup" para começar a instalação e em seguida se abri
 
 </div>
 
-Após isso, confirmamos com um "ENTER" para prosseguir automaticamente coma instalação e em seguida escolher o numero do disco que será usado, nesse caso o disco "0".
+Após isso, confirmamos com um **"ENTER"** para prosseguir automaticamente coma instalação e em seguida escolher o número de identificação do disco que será usado, nesse caso o disco **"0"**.
 
 <div align="center">
 
@@ -69,7 +69,7 @@ Após isso, confirmamos com um "ENTER" para prosseguir automaticamente coma inst
 
 </div>
 
-Em seguida, confirmamos com "yes" para prosseguir na instalação, escolhemos o tamanho usado pelo MINIX 3, recomendado de "1914", e por fim confirmamos o tamanho escolhido com um "Y".
+Em seguida, confirmamos com **"yes"** para prosseguir na instalação, escolhemos o tamanho usado pelo [**MINIX 3**](https://www.minix3.org/), recomendado de **"1914"**, e por fim confirmamos o tamanho escolhido com um **"Y"**.
 
 <div align="center">
 
@@ -77,7 +77,7 @@ Em seguida, confirmamos com "yes" para prosseguir na instalação, escolhemos o 
 
 </div>
 
-Após isso, confirmamos o tamanho do bloco de sistema com "4" e são carregados alguns arquivos de instalação.
+Após isso, confirmamos o tamanho do bloco de sistema com **"4"** e são carregados alguns arquivos de instalação.
 
 <div align="center">
 
@@ -85,7 +85,7 @@ Após isso, confirmamos o tamanho do bloco de sistema com "4" e são carregados 
 
 </div>
 
-Por fim, escolhemos o modelo de interface de rede, conforme o hardware do usuário, a ser usado pelo MINIX 3 e definimos a configuração automática na opção "1. Automatically using DHCP" e então o sistema estará totalmente instalado, precisaremos apenas reiniciar o sistema dando um "reboot" e ele estará pronto para uso.
+Por fim, escolhemos o modelo de interface de rede, conforme o hardware do usuário, a ser usado pelo [**MINIX 3**](https://www.minix3.org/) e definimos a configuração automática na opção **"1. Automatically using DHCP"** e então o sistema estará totalmente instalado, precisaremos apenas reiniciar o sistema dando um **"reboot"** e ele estará pronto para uso.
 
 <div align="center">
 
