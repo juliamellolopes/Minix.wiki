@@ -1,1 +1,5 @@
-Escalonamento, politica e aplicabilidade
+# Escalonamento 
+
+# Politica 
+
+# Aplicabilidade
