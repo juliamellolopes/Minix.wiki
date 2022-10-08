@@ -41,5 +41,49 @@ Após a seleção da ISO, passa a escolha do nome da máquina virtual que será 
 
 </div>
 
+Ao iniciarmos a máquina virtual criada começarão os passos para instalação do [**MINIX 3**](https://www.minix3.org/). Assim, na tela inicial escolheremos a opção "1. Regular MINIX 3", em seguida será pedido um login, basta digitar "root".
+
+<div align="center">
+
+<img src="https://user-images.githubusercontent.com/84411392/194723929-319c82e3-c568-4da6-825d-e1e210fb3052.png" width="800px"/>
+
+</div>
+
+Em seguida digitaremos "setup" para começar a instalação e em seguida se abrirá um MENU com 4 opções, porém só apertaremos ENTER para continuar com a instalação, então escolheremos o idioma que será usado para o teclado.
+<div align="center">
+
+<img src="https://user-images.githubusercontent.com/84411392/194724306-eb8d33d6-bb13-4151-8b70-98d1e3321e1f.png" width="800px"/>
+
+</div>
+
+Após isso, 
+<div align="center">
+
+<img src="https://user-images.githubusercontent.com/84411392/194724357-89eeb947-d608-48e3-9eef-8accfbee39de.png" width="800px"/>
+
+</div>
+
+Em seguida,
+<div align="center">
+
+<img src="https://user-images.githubusercontent.com/84411392/194724414-6f7e79bb-845c-461b-8c39-73d6297f189c.png" width="800px"/>
+
+</div>
+
+Após isso, 
+
+<div align="center">
+
+<img src="https://user-images.githubusercontent.com/84411392/194724439-ef7dcdd7-3e5f-4844-828b-2e4b7d07c45b.png" width="800px"/>
+
+</div>
+Por fim,
+
+<div align="center">
+
+<img src="https://user-images.githubusercontent.com/84411392/194724475-be16d9f8-ac90-414e-b6f5-9cbb4b559249.png" width="800px"/>
+
+</div>
+
 
 
