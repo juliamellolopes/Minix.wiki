@@ -27,7 +27,7 @@ Após o download da ISO do [**MINIX 3**](https://www.minix3.org/) na [**Versão 
 </div>
 
 
-Após a escolha dessa opção abrirá uma caixa pedindo para escolher a ISO que iremos instalar na máquina virtual que estamos tentando criar, então selecionamos a opção **"Browse"** e encontramos o local onde o download da ISO do [**MINIX 3**](https://www.minix3.org/) na [**Versão 3.3.0**](http://download.minix3.org/iso/minix_R3.3.0-588a35b.iso.bz2) foi baixada.
+Após a escolha dessa opção abrirá uma caixa pedindo para escolher a ISO que iremos instalar na máquina virtual que estamos tentando criar, então selecionamos a opção **"Browse"** e encontramos o local onde o download da ISO do [**MINIX 3**](https://www.minix3.org/) na [**Versão 3.3.0**](http://download.minix3.org/iso/minix_R3.3.0-588a35b.iso.bz2) baixada.
 
 <div align="center">
 
@@ -103,7 +103,7 @@ Para criarmos nosso primeiro **"Hello World"** em C no MINIX, primeiramente inic
 
 </div>
 
-Já dentro do arquivo digitamos nosso código em **C** para criação do **"Hello World"**. Logo em seguida, utilizamos o atalho "CTRL + W" para salvar o que digitamos e então "CTRL + S" para voltar ao terminal.
+Já dentro do arquivo digitamos nosso código em **C** para criação do **"Hello World"**. Logo em seguida, utilizamos o atalho **"CTRL + W"** para salvar o que digitamos e então **"CTRL + S"** para voltar ao terminal.
 
 <div align="center">
 
@@ -111,7 +111,7 @@ Já dentro do arquivo digitamos nosso código em **C** para criação do **"Hell
 
 </div>
 
-De volta ao terminal, para compilar o código criado digitamos **"sh + (nome do arquivo)"** e se tudo estiver correto aparecerá logo abaixo o primeiro **"Hello World"** realizado no MINIX 3.
+De volta ao terminal, para compilar o código criado digitamos **"sh + (nome do arquivo)"** e se tudo estiver correto aparecerá logo abaixo o primeiro **"Hello World"** feito em **C**no [**MINIX 3**](https://www.minix3.org/)
 
 <div align="center">
 
