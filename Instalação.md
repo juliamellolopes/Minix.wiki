@@ -18,7 +18,7 @@ Ao fim da instalação, partiremos para fazer o download da ISO do [**MINIX 3**]
 
 </div>
 
-Após o download da ISO do [**MINIX 3**](https://www.minix3.org/) na [**Versão 3.3.0**](http://download.minix3.org/iso/minix_R3.3.0-588a35b.iso.bz2), voltaremos ao [**VMware Workstation Player**](https://www.vmware.com/br/products/workstation-player/workstation-player-evaluation.html) e criareamos nossa máquina virtual clicando no botão "Create a New Virtual Machine".
+Após o download da ISO do [**MINIX 3**](https://www.minix3.org/) na [**Versão 3.3.0**](http://download.minix3.org/iso/minix_R3.3.0-588a35b.iso.bz2), voltaremos ao [**VMware Workstation Player**](https://www.vmware.com/br/products/workstation-player/workstation-player-evaluation.html) e criareamos nossa máquina virtual clicando no botão **"Create a New Virtual Machine"**.
 
 <div align="center">
 
@@ -27,7 +27,7 @@ Após o download da ISO do [**MINIX 3**](https://www.minix3.org/) na [**Versão 
 </div>
 
 
-Após a escolha dessa opção abrirá uma caixa pedindo para escolher a ISO que iremos instalar na máquina virtual que estamos tentando criar, então selecionamos a opção "Browse" e encontramos o local onde o download da ISO do [**MINIX 3**](https://www.minix3.org/) na [**Versão 3.3.0**](http://download.minix3.org/iso/minix_R3.3.0-588a35b.iso.bz2) foi baixada.
+Após a escolha dessa opção abrirá uma caixa pedindo para escolher a ISO que iremos instalar na máquina virtual que estamos tentando criar, então selecionamos a opção **"Browse"** e encontramos o local onde o download da ISO do [**MINIX 3**](https://www.minix3.org/) na [**Versão 3.3.0**](http://download.minix3.org/iso/minix_R3.3.0-588a35b.iso.bz2) foi baixada.
 
 <div align="center">
 
