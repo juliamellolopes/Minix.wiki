@@ -8,4 +8,5 @@ Após o download da ISO do MINIX 3 na [**Versão 3.3.0**](http://download.minix3
 
 Após a escolha dessa opção abrirá uma caixa pedindo para escolher a ISO que iremos instalar na máquina virtual que estamos tentando criar, então selecionamos a opção "Browse" e encontramos o local onde o download da ISO do MINIX 3 na [**Versão 3.3.0**](http://download.minix3.org/iso/minix_R3.3.0-588a35b.iso.bz2) foi baixada.
 
-Após a seleção
+Após a seleção da ISO, passa a escolha do nome da máquina virtual que será criada, esse nome fica a cargo do usuário. Em seguida, passaremos para a alocação do espaço em disco que será usado pela máquina virtual, seguiremos o padrão recomendado e deixaremos 10 GB de espaço em disco, e por fim, finalizamos a criação de nossa máquina virtual, que logo em seguida será aberta e iniciaremos, enfim a instalação do MINIX 3.
+
