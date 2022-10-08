@@ -1,0 +1,1 @@
+Primeiramente, para a instalação do MINIX 3 recomenda-se o uso de uma máquina virtual
