@@ -95,7 +95,26 @@ Por fim, escolhemos o modelo de interface de rede, conforme o hardware do usuár
 
 # Primeiro "Hello World" no MINIX 3
 
-Para criarmos nosso primeiro "Hello World" em C no MINIX, primeiramente precisaremos logar no sistema com **"root"** e em seguida criaremos um arquivo
+Para criarmos nosso primeiro **"Hello World"** em C no MINIX, primeiramente iniciaremos nossa máquina virtual e precisaremos logar no sistema como **"root"**.Em seguida criaremos um arquivo com o comando "**touch + (nome do arquivo).c**", e depois damos o comando **"ls"** para verificar se o arquivo foi realmente criado. Por fim, após confirmação de que o arquivo foi criado inserimos o comando **"mined + (nome do arquivo)"** para podermos abri-lo e edita-lo.
 
+<div align="center">
 
+<img src="https://user-images.githubusercontent.com/84411392/194725976-3384c2d3-8ecd-403c-8881-58d2a2ecaba0.png" width="800px"/>
 
+</div>
+
+Já dentro do arquivo digitamos nosso código em **C** para criação do **"Hello World"**. Logo em seguida, utilizamos o atalho "CTRL + W" para salvar o que digitamos e então "CTRL + S" para voltar ao terminal.
+
+<div align="center">
+
+<img src="https://user-images.githubusercontent.com/84411392/194726247-45a37bb9-8a3f-4516-a554-8b7fd61d626d.png" width="800px"/>
+
+</div>
+
+De volta ao terminal, para compilar o código criado digitamos **"sh + (nome do arquivo)"** e se tudo estiver correto aparecerá logo abaixo o primeiro **"Hello World"** realizado no MINIX 3.
+
+<div align="center">
+
+<img src="https://user-images.githubusercontent.com/84411392/194726225-fc4dfef8-b656-476c-a7b9-12541b364130.png" width="800px"/>
+
+</div>
