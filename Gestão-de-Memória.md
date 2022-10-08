@@ -122,7 +122,7 @@ Para cada `entrada de mproc` é feita uma pesquisa dos campos `mp_dev`, `mp_ino`
 
 
 
-# Lacuna
+# Lacunas
 
 <p align="justify">
 
