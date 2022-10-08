@@ -1,0 +1,1 @@
+Escalonamento, politica e aplicabilidade
