@@ -154,7 +154,9 @@ Já dentro do arquivo digitamos nosso código em **C** para criação do **"Hell
 </div>
 
 <p align="justify">
-De volta ao terminal, para compilar o código criado digitamos **"sh + (nome do arquivo)"** e se tudo estiver correto aparecerá logo abaixo o primeiro **"Hello World"** feito em **C**no [**MINIX 3**](https://www.minix3.org/)
+
+De volta ao terminal, para compilar o código criado digitamos **"sh + (nome do arquivo)"** e se tudo estiver correto aparecerá logo abaixo o primeiro **"Hello World"** feito em **C** no [**MINIX 3**](https://www.minix3.org/).
+
 </p>
 
 <div align="center">
