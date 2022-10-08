@@ -29,7 +29,7 @@ Após a escolha dessa opção abrirá uma caixa pedindo para escolher a ISO que 
 
 <div align="center">
 
-<img src="https://user-images.githubusercontent.com/84411392/194723651-1a1f3d38-e73f-4321-bb31-5739609d1bc1.png" width="800px"/>
+<img src="https://user-images.githubusercontent.com/84411392/194723744-8ca89d2b-d7b7-420d-ab56-852b1ec75876.png" width="800px"/>
 
 </div>
 
