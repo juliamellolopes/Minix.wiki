@@ -29,9 +29,8 @@ Fatores importantes mais especificamente para os **sistemas interativos** são O
  - **loteria**
 </p>
 
-### Escalonamento Round-Robin
+## Escalonamento Round-Robin
 <p align="justify">
-
+Seu funcionamento se baseia em uma lista de processos aonde
 </p>
 
-## Aplicabilidade
