@@ -23,3 +23,5 @@ O Minix 3 é um novo sistema operacional open-source projetado para ser altament
  - drivers de dispositivos executam como processos de usuário
  - linguagens: cc, gcc, g++, perl, python, etc.
  - inclusão de vários novos programas
+
+A versão 3 do Minix é descrito na terceira edição do livro "Operating Systems: Design and Implementation 3nd Edition" (OSDI 3) de Andrew S. Tanenbaum e Albert S. Woodhull.
