@@ -4,6 +4,7 @@
 ![image](https://user-images.githubusercontent.com/84408875/194785058-c7206718-5301-4ccf-b587-1d49c6b09aae.png)
 
 </div>
+
 > Esta documentação tem como objetivo explicar sobre o sistema operacional MINIX 3, mostraremos dês da sua instalação a sua estrutura de funcionamento.
 
 ## Introdução.
