@@ -31,6 +31,12 @@ Fatores importantes mais especificamente para os **sistemas interativos** são O
 
 ## Escalonamento Round-Robin
 <p align="justify">
-Seu funcionamento se baseia em uma lista de processos aonde
+Seu funcionamento se baseia em uma lista de processos aonde a CPU executa sempre a cabeça da lista, ou seja, o primeiro processo. Ao terminar essa execução a CPU coloca esse processo no final da lista. No Minix o **quantun**, que é o tempo de execução que a CPU está disposta a executar um processo, é definido como 200 milissegundo, porém esse valor precisa ainda ser escudado, porque nem sempre quanto mais tempo de quantum melhor.
 </p>
 
+<div align="center">
+
+![image](https://user-images.githubusercontent.com/84408875/194781327-4d637f6c-1b0a-4eb0-8995-90b545490cb1.png)
+
+**Figura 2: Podemos observar como é o funcionamento desse escalonamento. Onde na parte (a) mostra como é o inicio do processo e o (b) como fica depois de finalizado.**
+</div>
