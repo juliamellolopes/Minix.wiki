@@ -1,7 +1,7 @@
 # Escalonamento 
 <p align="justify">
 
-Nessa página será apresentado o funcionamento do Escalonamento no sistema operacional Minix.
+>Nessa página será apresentado o funcionamento do Escalonamento no sistema operacional Minix.
 
 O Minix devido ao seu projeto de **Micro-Kernel** tem uma pequena quantidade de processos que são executados em modo de **kernel**, sendo assim com grande parte do sistema sendo executados em modo de usuário. Para o Minix, o escalonador de processos de usuário tem uma importância extra já que terá que lidar com uma quantidade bem maior do que o escalonador de **kernel**. Desse modo é vital que o Minix tenho um instalador justo e responsível em espaço de usuário.
 </p>
@@ -11,13 +11,27 @@ O Minix devido ao seu projeto de **Micro-Kernel** tem uma pequena quantidade de 
 ![image](https://user-images.githubusercontent.com/84408875/194776233-6cd3bdfe-9ea8-439e-806d-b81628a8ec05.png)
 
 **Figura 1: Minix 3 está estruturado em quatro camadas.
-Apenas processos na camada inferior podem usar instruções **(modo de kermel)** privilégiadas.**
+Apenas processos na camada inferior podem usar instruções **(modo de kernel)** privilégiadas.**
 </div>
 
-# Politica 
+## Politica 
 <p align="justify">
 
+Os algoritmos de escalonamento servem para implementar politicas que controlam a execução de múltiplos processos uma vez que cada CPU pode ser acessa por apenas um processo por vez, em geral esses algoritmos prezam por:
+ - **Justiça:** fazer com que cada processo tenha um tempo justo de CPU;
+ - **Equilíbrio:** tentando manter todas as partes do sistema ocupadas.
+
+Fatores importantes mais especificamente para os **sistemas interativos** são O tempo de resposta a proporcionalidade, cumprindo as expectativas do usuário.
+
+> Então para fazer algumas comparações vamos analisar os algoritmos: 
+ - **round-robin**
+ - **múltiplas filas de prioridade(padrão do MINIX 3)**
+ - **loteria**
+</p>
+
+### Escalonamento Round-Robin
+<p align="justify">
 
 </p>
 
-# Aplicabilidade
+## Aplicabilidade
