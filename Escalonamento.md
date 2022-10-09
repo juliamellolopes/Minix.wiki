@@ -46,5 +46,13 @@ No **Minix** o **quantun**, que é o tempo de execução que a CPU está dispost
 ## Escalonamento padrão do MINIX 3
 <p align="justify">
 
-
+Nesse escalonamento utiliza 16 filas de prioridade, de 0 até 15, onde zero é mais importante e quinze menos importante. Dessa maneira, na fila zero, normalmente, então tarefas e processos do sistema, a fila quinze é reservada para processos em IDLE, e as filas de sete a quatorze geralmente possuem os processos de usuário. A implementação desse escalonador é feita tanto no espaço do núcleo quanto no do usuário, onde, o núcleo fica responsável pelo gerenciamento de cada fila individual e enviar mensagem ao escalonador do usuário avisando quando um processo termina, e a parte do escalonador do usuário ela lida com a prioridades, ela que promove ou rebaixa os processos.
 </p>
+
+
+<div align="center">
+
+![image](https://user-images.githubusercontent.com/84408875/194782198-5c21fd38-341d-4791-9e3b-f3222d208665.png)
+
+**Figura 3: O escalonador mantém dezesseis filas, uma por nível de prioridade. Mostrado aqui é o enfileiramento inicial de processos quando o Minix 3 inicia.**
+</div>
