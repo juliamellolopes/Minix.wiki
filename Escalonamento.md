@@ -31,6 +31,7 @@ Fatores importantes mais especificamente para os **sistemas interativos** são O
 
 ## Escalonamento Round-Robin
 <p align="justify">
+
 Seu funcionamento se baseia em uma lista de processos aonde a CPU executa sempre a cabeça da lista, ou seja, o primeiro processo. Ao terminar essa execução a CPU coloca esse processo no final da lista. 
 </p>
 
@@ -55,4 +56,17 @@ Nesse escalonamento utiliza 16 filas de prioridade, de 0 até 15, onde zero é m
 ![image](https://user-images.githubusercontent.com/84408875/194782198-5c21fd38-341d-4791-9e3b-f3222d208665.png)
 
 **Figura 3: O escalonador mantém dezesseis filas, uma por nível de prioridade. Mostrado aqui é o enfileiramento inicial de processos quando o Minix 3 inicia.**
+</div>
+
+## Escalonamento por Loteria
+<p align="justify">
+
+O algoritmo de escalonamento por loteria é algoritmo probabilístico onde nós atribuímos para cada processo um numero de bilhetes de maneira proporcional á sua prioridade. Objetos que estão na fila zero, a fila de maior prioridade entre todas as dezesseis, recebera dezesseis tíquetes, seguindo na fila um vai receber quinze tíquetes, e eles vão diminuindo dessa maneira até chegar na fila quinze, de menor prioridade, que vai receber apenas um tíquete. No momento da seleção de um novo processo a ser executado fazemos a soma de todo os tíquetes que foram distribuídos, essa soma é dada pelo somatório da função num_bilhetes da fila zero até a quinze, como pode ser observado na imagem a baixo. A partir dessa soma sorteamos um valor de um até o total de tíquetes, para escolher a fila sorteada a partir desse numero aleatório não refazemos a soma até a primeira fila por soma parcial contendo o valor escolhido, a fila sorteada terá o processo na cabeça daquele executável se ele puder ser executado, caso ele não possa ser executado iniciamos o processo de sorteio novamente.
+</p>
+
+<div align="center">
+
+![image](https://user-images.githubusercontent.com/84408875/194782973-a64d7c98-b04a-4e0b-b95e-392abf6fcaea.png)
+
+**Figura 2: Podemos observar como é o funcionamento desse escalonamento.**
 </div>
