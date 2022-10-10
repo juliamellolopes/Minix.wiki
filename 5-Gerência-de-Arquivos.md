@@ -5,12 +5,15 @@
 
 Os arquivos, no geral, são uma forma de armazenar informações em disco. Ou seja, quando um processo está sendo executado, ele armazena informações e, quando esse mesmo processo é finalizado, toda a informação acaba sendo perdida. Porém, se as informações forem gravadas em formato de arquivo, elas poderão ser lidas e utilizadas por outros processos novamente.
 
+Como em qualquer sistema de arquivos, o sistema de arquivos do `MINIX` deve alocar e desalocar o espaço para os arquivos, monitorar blocos de disco e liberar espaço, oferecer alguma maneira de proteger arquivos contra uso não-autorizado.
+
 <h3> Alguns conceitos sobre o gerenciamento de arquivo: </h3>
 
 - Arquivos comuns contém informações do usuário.
 - Arquivos especiais de caracteres relacionam-se com a `E/S`, que acabam sendo utilizados para modelar dispositivos de `E/S` seriais como terminais, impressoras e redes.
 - No sistema operacional `Minix`, o sistema de arquivos funciona como um servidor de arquivos que é executado na própria máquina do usuário.
 - Os arquivos mais comuns são ASCII e binários.
+- Pode ser armazenado em qualquer dispositivo de bloco, como um disco rígido ou um pendrive.
 
 </p>
 
