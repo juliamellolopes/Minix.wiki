@@ -25,5 +25,7 @@ Ao ser executado, o handler efetua a troca de texto.
 
 ## Ações no Chaveamento
 
+
+
 Primeiro precisamos salvar o contexto do processador, incluindo o PC e outros registradores. Assim pode-se alterar o BCP (Bloco de controle de processo) do processo que está no estado “em-execução” e movê-lo para uma fila apropriada e selecionar outro processo para execução. Logo após altera-se o BCP do processo selecionado e as tabelas de gerência de memória e por fim restauramos o contexto do processo anterior selecionado.
 
