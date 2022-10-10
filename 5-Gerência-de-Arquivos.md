@@ -51,3 +51,27 @@ Os blocos de dados são os blocos finais, que são usados um cache de blocos par
 
 </p>
 
+# Segurança no MINIX
+
+<p align="justify">
+
+No `MINIX`, os arquivos e diretórios são protegidos através de um código de proteção de 11 bits, dividido em três campos de três bits cada.
+
+- O primeiro campo, `Proprietário`, é definido por quem é o dono do SO.
+- O segundo campo, `Grupo do Proprietário`, é ele quem define, dando permissões as pessoas .
+- O terceiro campo, `Demais Pessoas`, são os que não estão no grupo do proprietário, são as outras pessoas que irão utilizar o sistema.
+
+Cada campo tem um bit para acesso de `leitura (r)`, um para `escrita (w)` e um para `execução (x)`. São conhecidos como bits `rwx`.
+
+Representação da proteção de 11 bits: `rwx - rw - w` 
+
+- No grupo do `Proprietário`, primeiro campo, é possível fazer a leitura, a escrita e a execução nesse arquivo/pasta.
+- No `Grupo do Proprietário`, segundo campo, é possível fazer apenas a leitura e a escrita. Não pode fazer a execução do arquivo devido ao campo de execução estar vazio.
+- Enquanto as `Demais Pessoas`, terceiro campo, podem apenas escrever. Isso porque os demais campos (leitura e execução) estão vazios.
+
+Todo arquivo para que possa ser lido ou escrito, deve ser aberto. É nesse momento que as permissões são verificadas pelo sistema operacional.
+
+Quando o usuário possui o acesso a ele, o sistema retorna um valor inteiro chamado descritor de arquivo para ser usado nas operações seguintes, mas se o acesso for negado, é retornado um `código de erro (-1)`.
+
+
+</p>
